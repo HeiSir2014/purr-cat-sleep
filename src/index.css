@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f0f9ff;
+  --color-primary-100: #e0f2fe;
+  --color-primary-200: #bae6fd;
+  --color-primary-300: #7dd3fc;
+  --color-primary-400: #38bdf8;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #0284c7;
+  --color-primary-700: #0369a1;
+  --color-primary-800: #075985;
+  --color-primary-900: #0c4a6e;
+  
+  --color-night-50: #f8fafc;
+  --color-night-100: #f1f5f9;
+  --color-night-200: #e2e8f0;
+  --color-night-300: #cbd5e1;
+  --color-night-400: #94a3b8;
+  --color-night-500: #64748b;
+  --color-night-600: #475569;
+  --color-night-700: #334155;
+  --color-night-800: #1e293b;
+  --color-night-900: #0f172a;
+  
+  --color-sleep-50: #fdf4ff;
+  --color-sleep-100: #fae8ff;
+  --color-sleep-200: #f5d0fe;
+  --color-sleep-300: #f0abfc;
+  --color-sleep-400: #e879f9;
+  --color-sleep-500: #d946ef;
+  --color-sleep-600: #c026d3;
+  --color-sleep-700: #a21caf;
+  --color-sleep-800: #86198f;
+  --color-sleep-900: #701a75;
+}
+
+@layer base {
+  body {
+    @apply bg-night-900 text-white font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@utilities {
+  .glass-effect {
+    background-color: rgb(255 255 255 / 0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgb(255 255 255 / 0.2);
+  }
+  
+  .gradient-text {
+    background: linear-gradient(to right, var(--color-primary-400), var(--color-sleep-400));
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .gradient-bg {
+    background: linear-gradient(to bottom right, var(--color-night-800), var(--color-night-900), var(--color-sleep-900));
+  }
+  
+  .card-hover {
+    transition: all 300ms;
+  }
+  
+  .card-hover:hover {
+    transform: scale(1.05);
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  }
+  
+  .button-primary {
+    background: linear-gradient(to right, var(--color-primary-500), var(--color-sleep-500));
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 500;
+    transition: all 300ms;
+  }
+  
+  .button-primary:hover {
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    transform: scale(1.05);
+  }
+  
+  .button-primary:active {
+    transform: scale(0.95);
+  }
+  
+  .button-secondary {
+    background-color: rgb(255 255 255 / 0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgb(255 255 255 / 0.2);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 500;
+    transition: all 300ms;
+  }
+  
+  .button-secondary:hover {
+    background-color: rgb(255 255 255 / 0.2);
+  }
+  
+  .button-secondary:active {
+    transform: scale(0.95);
+  }
+} 

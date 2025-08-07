@@ -1,0 +1,47 @@
+{
+  "identifier": "com.purrcatsleep.app",
+  "productName": "呼噜猫",
+  "version": "0.0.1",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://192.168.3.4:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "呼噜猫",
+        "width": 400,
+        "height": 800,
+        "minWidth": 350,
+        "minHeight": 600,
+        "center": true,
+        "decorations": true,
+        "transparent": false
+      }
+    ],
+    "security": {
+      "csp": null,
+      "capabilities": ["main-capability", "mobile-capability"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all"
+  },
+  "plugins": {
+    "shell": {
+      "open": true
+    },
+    "fs": {
+      "scope": ["$APPDATA/*", "$APPDATA/audio_assets/*"]
+    },
+    "notification": {
+      "all": true
+    },
+    "globalShortcut": {
+      "all": true
+    }
+  }
+} 

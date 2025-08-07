@@ -1,0 +1,30 @@
+{
+  "$schema": "../gen/schemas/mobile-schema.json",
+  "identifier": "mobile-capability",
+  "windows": [
+    "main"
+  ],
+  "platforms": [
+    "iOS",
+    "android"
+  ],
+  "permissions": [
+    "audio:allow-play",
+    "audio:allow-stop",
+    "audio:allow-set-volume",
+    "audio:allow-set-timer",
+    "audio:allow-cancel-timer",
+    "audio:allow-start-sleep-detection",
+    "audio:allow-stop-sleep-detection",
+    "audio:allow-get-current-audio",
+    "audio:allow-get-volume",
+    "audio:allow-get-timer",
+    "audio:allow-get-sleep-detection-status",
+    "audio:allow-record-audio",
+    "audio:allow-get-record-audio-status",
+    "audio:allow-stop-record-audio",
+    "audio:allow-get-record-audio-duration",
+    "audio:allow-get-record-audio-path",
+    "audio:allow-get-record-audio-size"
+  ]
+}
